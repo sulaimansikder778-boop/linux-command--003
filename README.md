@@ -124,13 +124,13 @@
 * 
 * ###tool usage & exploitation
 * 
-*# Tool Usage & Exploitation - Metasploit Framework
+*### Tool Usage & Exploitation - Metasploit Framework
 
 * msfconsole : launch the interactive command-line interface of the Metasploit Framework (the world's most used penetration testing platform).
 * full form : Metasploit Framework Console.
 * ex : msfconsole
 
-## Common Workflow Commands inside msfconsole:
+# Common Workflow Commands inside msfconsole:
 * search [keyword] : search for specific exploits, payloads, or vulnerabilities within the database.
 * use [exploit_path] : select and load a specific exploit module to target a system.
 * show options : display the required variables (like IPs, ports) needed to run the exploit.
