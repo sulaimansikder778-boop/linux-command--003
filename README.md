@@ -122,9 +122,9 @@
 * full form : Export Environment Variable.
 * ex : export TOKEN="xyz789"
 * 
-* ###tool usage & exploitation
-* 
-*### Tool Usage & Exploitation - Metasploit Framework
+###tool usage & exploitation
+
+# Tool Usage & Exploitation - Metasploit Framework
 
 * msfconsole : launch the interactive command-line interface of the Metasploit Framework (the world's most used penetration testing platform).
 * full form : Metasploit Framework Console.
